@@ -1,1 +1,1 @@
-{"client_id":"https://raw.githubusercontent.com/TR66664/chatterfy-mcp-client/main/client.json","client_name":"Chatterfy AI Connector","redirect_uris":["https://raw.githubusercontent.com/TR66664/chatterfy-mcp-client/main/client.json/cb"]}
+{"client_id":"https://TR66664.github.io/chatterfy-mcp-client/client.json","client_name":"Chatterfy AI Connector","redirect_uris":["https://TR66664.github.io/chatterfy-mcp-client/callback.html"],"post_logout_redirect_uris":[]}
